@@ -8,7 +8,8 @@ import Projects from './Components/Projects'
 import Experience from './Components/Experience'
 import Contact from './Components/Contact'
 import Footer from './Components/Footer'
-import ParticlesBackground from './Components/ParticlesBackground'
+import ParticlesBackground from './Components/VantaBackground'
+import VantaBackground from './Components/VantaBackground'
 
 function App() {
   const [darkMode, setDarkMode] = useState(true)
@@ -23,7 +24,7 @@ function App() {
 
   return (
     <div className="relative min-h-screen dark:bg-dark-500 transition-all duration-300">
-      <ParticlesBackground />
+      <VantaBackground/>
       <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
       
       <main className="relative z-10">
