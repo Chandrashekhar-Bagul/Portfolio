@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Skills from './components/Skills'
-import Projects from './components/Projects'
-import Experience from './components/Experience'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
-import ParticlesBackground from './components/ParticlesBackground'
+import Navbar from './Components/Navbar'
+import Hero from './Components/Hero'
+import About from './Components/About'
+import Skills from './Components/Skills'
+import Projects from './Components/Projects'
+import Experience from './Components/Experience'
+import Contact from './Components/Contact'
+import Footer from './Components/Footer'
+import ParticlesBackground from './Components/ParticlesBackground'
 
 function App() {
   const [darkMode, setDarkMode] = useState(true)
